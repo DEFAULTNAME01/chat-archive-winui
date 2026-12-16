@@ -1,0 +1,12 @@
+# Visual Studio local state and build output
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+
+# Local exports, generated archives and logs
+*.zip
+*.log
+ChatGPT 归档 */
+.chat-archive-*/
